@@ -1,6 +1,6 @@
 # FlowTask 📝
 
-FlowTask is a lightweight, easy-to-use static task management dashboard designed for students, freelancers, and small teams. It was built as a clean, beginner-friendly HTML/CSS project utilizing Bootstrap 5 to demonstrate intuitive, responsive UI design without the complexity of heavy JavaScript frameworks.
+FlowTask is a lightweight, easy-to-use static task management dashboard designed for students, freelancers, and small teams. It was built as a clean, beginner-friendly HTML/CSS project utilizing Bootstrap 5 to demonstrate intuitive, responsive UI design without JavaScript frameworks.
 
 ## ✨ Features
 
